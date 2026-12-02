@@ -1,0 +1,11 @@
+=== 1. Question answering, taught by three examples ===
+answer: Au
+
+=== 2. Extraction: pull the date out of a sentence ===
+extracted: 28 October
+
+=== 3. Classification: topic of a headline ===
+classified as: sports
+
+=== 4. The same classification with NO examples (zero-shot) ===
+raw continuation: 'Library\nDate: 2013-11-01\nSummary: Council approves funding for library repairs\nDate: 201'

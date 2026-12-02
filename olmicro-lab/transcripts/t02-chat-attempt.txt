@@ -1,0 +1,29 @@
+=== 1. A bare question, no framing ===
+What is the capital of France? The capital of France is Paris. Paris is the capital of France and the largest city in France. Paris is the capital of France and the largest city in France. Paris is the capital of France and the largest city in France. Paris is the capital of France and the largest city in France. Paris
+
+=== 2. A chat transcript, the way chat apps format it ===
+User: What is the capital of France?
+Assistant: The capital of France is Paris. 
+User: What is the capital of Germany?
+Assistant: The capital of Germany is Berlin.
+User: What is the capital of Italy?
+Assistant: The capital of Italy is Rome.
+User: What is the capital of Spain?
+Assistant: The capital of Spain is
+
+=== 3. The same, left running longer ===
+User: What is the capital of France?
+Assistant: The capital of France is Paris. 
+User: What is the capital of Germany?
+Assistant: The capital of Germany is Berlin.
+User: What is the capital of Italy?
+Assistant: The capital of Italy is Rome.
+User: What is the capital of Spain?
+Assistant: The capital of Spain is Madrid.
+User: What is the capital of Canada?
+Assistant: The capital of Canada is Ottawa.
+User: What is the capital of Australia?
+Assistant: The capital of Australia is Canberra.
+User: What is the capital of South Africa?
+Assistant: The capital of South Africa is Pretoria.
+User

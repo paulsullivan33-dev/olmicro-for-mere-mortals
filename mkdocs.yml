@@ -1,0 +1,22 @@
+site_name: Olmicro for Mere Mortals
+site_description: Working with Ai2's small fully open base models. What a base model is, how to run one, few-shot prompting, the checkpoint ladder, scripts, post-training, and honest limits.
+site_url: https://paulsullivan33-dev.github.io/olmicro-for-mere-mortals/
+
+# Guides live at the repo root (nice for GitHub browsing).
+# The deploy workflow copies them into docs/ before building.
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - What Olmicro Is: what-olmicro-is.md
+  - Base Models, Honestly: base-models-honestly.md
+  - Getting One Running: getting-one-running.md
+  - First Contact - Raw Completion: first-contact-raw-completion.md
+  - Few-Shot Prompting: few-shot-prompting.md
+  - The Checkpoint Ladder: the-checkpoint-ladder.md
+  - Olmicro Behind a Script: olmicro-behind-a-script.md
+  - Making It Yours - Post-Training: post-training.md
+  - Limits and When to Pick Something Else: limits-and-alternatives.md
+  - Glossary: glossary.md
+  - Writing Criteria: criteria.md

@@ -1,0 +1,10 @@
+step 1,000  : 6/12 correct (50%, chance is 25%)
+   sample completion: 'The capital of France is the capital of the French Republic, and the capital of the French Republic is'
+step 8,000  : 7/12 correct (58%, chance is 25%)
+   sample completion: 'The capital of France is the capital of France. The capital of France is the capital of France.'
+step 32,000 : 8/12 correct (67%, chance is 25%)
+   sample completion: 'The capital of France is the capital of the United Kingdom. The capital of the United Kingdom is the'
+step 128,000: 6/12 correct (50%, chance is 25%)
+   sample completion: 'The capital of France is the city of Paris, which is the largest city in the world. It'
+final (after all 3 stages): 11/12 correct (92%, chance is 25%)
+   sample completion: 'The capital of France is the city of ___, which is located in the ___ region of France. '

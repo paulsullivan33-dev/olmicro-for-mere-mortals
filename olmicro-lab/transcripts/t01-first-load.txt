@@ -1,0 +1,15 @@
+The fast path is not available because one of the required libraries is not installed. Falling back to torch implementation. To install, follow: https://github.com/fla-org/flash-linear-attention#installation
+Loading weights:   0%|          | 0/192 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 37/192 [00:00<00:00, 339.86it/s]Loading weights:  58%|█████▊    | 111/192 [00:00<00:00, 451.25it/s]Loading weights:  81%|████████  | 155/192 [00:00<00:00, 344.39it/s]Loading weights:  99%|█████████▉| 191/192 [00:00<00:00, 269.10it/s]Loading weights: 100%|██████████| 192/192 [00:00<00:00, 305.32it/s]
+loaded models/olmicro-275m-base in 2.5s on CPU, dtype=bfloat16
+parameters: 275.5M
+
+--- prompt: 'The capital of France is'  (8.4s for 25 tokens)
+The capital of France is the city of ___, which is located in the ___ region of France.
+A. Paris; Paris
+B. Rome;
+
+--- prompt: 'Water is made of hydrogen and'  (4.9s for 25 tokens)
+Water is made of hydrogen and oxygen. Hydrogen is a very light element, and oxygen is a very heavy element. The hydrogen and oxygen atoms are held
+
+--- prompt: 'To make a cup of tea, first boil the'  (5.8s for 25 tokens)
+To make a cup of tea, first boil the water in a pot. Then add the tea leaves and stir them together. Add the sugar and stir it again. Add the
